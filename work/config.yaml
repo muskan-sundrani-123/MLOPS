@@ -1,6 +1,4 @@
 # Settings for the delivery-time model.
-# Change values here, never in the code.
-
 data:
   path: ../data/delivery_times.csv
   features:
@@ -16,5 +14,6 @@ split:
 
 model:
   name: linear_regression
+
 training:
   max_rows: 300
